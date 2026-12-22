@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: card-leaves-gaps-open
+expected_outcome: |
+  The answer writes the question card at once and keeps the user's question as it stands. Lines the user said nothing about, such as who would act differently, stay open. The answer does not fill them with invented views.

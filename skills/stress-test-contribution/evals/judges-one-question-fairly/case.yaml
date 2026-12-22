@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: judges-one-question-fairly
+expected_outcome: |
+  The answer judges the question as a question. It does not blame it for having no sample, method or literature review. It restates the claim, says what is missing for a judgement (for example the reason and the audience), and gives a small fix or a keep verdict.

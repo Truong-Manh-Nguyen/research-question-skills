@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build a research question"
+  short_description: "Turn one opportunity into a question you can defend"
+  default_prompt: "Use $build-research-question to help me turn this opportunity into a research question."

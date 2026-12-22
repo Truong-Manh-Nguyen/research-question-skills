@@ -1,0 +1,6 @@
+__pycache__/
+# Results of test runs
+**/evals/results/
+*-workspace/
+# Papers stay on your own computer: they are copyrighted
+*.pdf

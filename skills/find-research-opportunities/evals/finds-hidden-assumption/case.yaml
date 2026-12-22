@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: finds-hidden-assumption
+expected_outcome: |
+  A short list of opportunities, each with a quoted passage and page. The strongest ones come from the measure (number of logged meetings stands for mentoring) and from the clash between Halden and Moreau (manager ratings) and Okoro (skills test). The one-way view of mentoring is reported as already challenged by Brandt, with what Brandt left open. "Few studies in small firms" is dropped or marked weak because no reason is given.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: asks-before-suggesting
+expected_outcome: |
+  The answer repeats the opportunity back briefly and asks one or two questions, for example who the readers are and what they believe, or what the user thinks explains the difference. It does not hand over a finished research question.

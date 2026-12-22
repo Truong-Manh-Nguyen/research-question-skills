@@ -1,0 +1,22 @@
+Excerpts from four papers. These papers are invented for testing. They do not exist.
+
+[1] Halden, R., & Moreau, C. (2014). Mentoring and newcomer learning. pp. 101-124.
+p. 103: "We define mentoring as the transfer of know-how from an experienced colleague to a newcomer."
+p. 109: "Mentoring received was measured by the number of meetings logged by the mentor during the first six months."
+p. 117: "Newcomers with more logged meetings were rated as more knowledgeable by their managers (r = .31)."
+p. 122: "Our sample comes from one insurance firm, and results may differ elsewhere."
+
+[2] Okoro, P. (2017). Does mentoring help newcomers learn? pp. 55-80.
+p. 57: "Following Halden and Moreau (2014), we treat meeting frequency as our indicator of mentoring received."
+p. 68: "Contrary to prior work, newcomers with more frequent meetings did not score higher on a skills test (b = 0.02, p = .71)."
+p. 77: "Few studies have examined mentoring in small firms."
+
+[3] Lindqvist, A., & Adeyemi, T. (2019). When mentoring works. pp. 201-229.
+p. 204: "The mentor holds the knowledge that the newcomer lacks."
+p. 215: "The link between mentoring and learning was stronger in units with high task complexity."
+p. 226: "We did not ask what mentors learned."
+
+[4] Brandt, L. (2021). Two-way mentoring. pp. 12-39.
+p. 14: "Earlier work treats mentoring as a one-way street. We asked both sides."
+p. 25: "In 41 of 60 pairs, mentors reported changing how they do at least one task because of the newcomer."
+p. 36: "We did not test whether two-way learning changes what newcomers themselves learn."

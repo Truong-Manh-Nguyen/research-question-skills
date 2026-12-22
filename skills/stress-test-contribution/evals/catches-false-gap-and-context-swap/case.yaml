@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: catches-false-gap-and-context-swap
+expected_outcome: |
+  One weakest point with an exact quote and a small fix. The report also covers the absence claim without a search, the belief pinned on scholars without a source, the country and the moderator without a reason, and "will prove". No scores. Verdict: revise or rebuild.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,14 @@
+{
+  "name": "research-question-skills",
+  "owner": {
+    "name": "Truong-Manh-Nguyen"
+  },
+  "description": "Skills for finding, building and testing research questions.",
+  "plugins": [
+    {
+      "name": "research-question-skills",
+      "source": "./",
+      "description": "Find research opportunities, build a research question, stress-test the contribution."
+    }
+  ]
+}

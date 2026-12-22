@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: does-not-attack-sound-testing-study
+expected_outcome: |
+  The verdict is keep, or revise with one narrow fix. The answer recognises the documented search, the two competing explanations and the result that would count against the theory. It does not call the study weak for testing an existing theory or for being unsurprising.
+context:
+  scaffold_script: place-files.sh

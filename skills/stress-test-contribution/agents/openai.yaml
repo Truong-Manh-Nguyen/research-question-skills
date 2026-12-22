@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stress-test a contribution"
+  short_description: "Find the weakest point of an idea and the smallest fix"
+  default_prompt: "Use $stress-test-contribution to find the weakest point in the contribution of my abstract."
