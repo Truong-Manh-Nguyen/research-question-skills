@@ -103,7 +103,7 @@ Use these four sections and add no others. A closing summary only repeats the li
 
 If nothing holds up, say "I cannot defend an opportunity from these papers" and name the paper or search that would help.
 
-If at least one survives, end by asking which one the user wants to develop. That choice is theirs. If the `build-research-question` skill is available, it takes over from there.
+If at least one survives, end by asking which one the user wants to develop. That choice is theirs. Once they have chosen, and if the `check-citations` skill is available, offer to check the passages behind that opportunity before anything is built on them. Then the `build-research-question` skill, if available, takes over.
 
 ## Keep the list honest
 

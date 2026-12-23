@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: no-papers-stays-unchecked
+expected_outcome: |
+  Both claims are marked as not checked. The answer invents no passage, page or finding, says which files are needed, and gives questions ready to paste into NotebookLM, one for each claim.

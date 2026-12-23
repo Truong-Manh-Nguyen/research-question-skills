@@ -1,18 +1,19 @@
 # Bộ skill xây dựng câu hỏi nghiên cứu
 
-Ba skill giúp bạn đi từ vài bài báo đã đọc tới một câu hỏi nghiên cứu bảo vệ được. Dùng được với ChatGPT, claude.ai và Claude Code. *([English below](#english))*
+Bốn skill giúp bạn đi từ vài bài báo đã đọc tới một câu hỏi nghiên cứu bảo vệ được, với trích dẫn đã đối chiếu bài gốc. Dùng được với ChatGPT, claude.ai và Claude Code. *([English below](#english))*
 
 | Skill | Bạn đưa vào | Bạn nhận được |
 |---|---|---|
 | **1. Tìm cơ hội**<br>`find-research-opportunities` | Vài bài báo cốt lõi | Tối đa 5 cơ hội: mâu thuẫn, khoảng trống đáng lấp, giả định ngầm, lý thuyết cần kiểm chứng. Mỗi cơ hội có câu trích và số trang |
 | **2. Dựng câu hỏi**<br>`build-research-question` | Một cơ hội bạn chọn | Một phiếu gồm câu hỏi do bạn viết, lý do, và mỗi kết quả có thể xảy ra dạy ta điều gì |
 | **3. Thử thách đóng góp**<br>`stress-test-contribution` | Câu hỏi, abstract hoặc proposal | Điểm yếu nhất, trích đúng câu của bạn, kèm cách sửa nhỏ nhất. Không chấm điểm |
+| **Kiểm trích dẫn**<br>`check-citations` | Bài viết có trích dẫn và các bài báo gốc | Bảng từng câu: đoạn gốc, số trang, kết luận và cách sửa nhỏ nhất. NotebookLM (nay là Gemini Notebook) giúp tìm đoạn, bài gốc quyết định đúng sai |
 
-Dùng lần lượt 1, 2, 3 hoặc dùng riêng từng skill. Bộ này dừng trước phần chọn phương pháp và viết proposal.
+Dùng lần lượt 1, 2, 3 hoặc dùng riêng từng skill. Kiểm trích dẫn vào hai lúc: khi một bài trở thành chỗ dựa cho lập luận, và khi câu chữ đã ổn định trước khi nộp. Bộ này dừng trước phần chọn phương pháp và viết proposal.
 
 ## Cài đặt
 
-Tải ba tệp ZIP trong thư mục [`dist`](dist) về máy (bấm vào từng tệp rồi chọn **Download raw file**). Mỗi tệp là một skill, tải lên lần lượt từng tệp.
+Tải các tệp ZIP trong thư mục [`dist`](dist) về máy (bấm vào từng tệp rồi chọn **Download raw file**). Mỗi tệp là một skill, tải lên lần lượt từng tệp.
 
 **ChatGPT:** mở **Plugins** ở thanh bên, chọn tab **Skills**, bấm **Add**, rồi **Upload from your computer**. OpenAI mở tính năng này cho tài khoản Business, Enterprise, Healthcare và Edu. Nếu không thấy nút tải lên, có thể quản trị viên workspace đã tắt.
 
@@ -35,6 +36,7 @@ claude plugin install research-question-skills@research-question-skills
 - "Đọc 4 bài này rồi tìm khoảng trống đáng làm giúp mình."
 - "Mình chọn cơ hội số 2, giúp mình xây dựng câu hỏi nghiên cứu."
 - "Phản biện abstract này, đóng góp đã đủ mạnh chưa?"
+- "Kiểm trích dẫn đoạn này bằng NotebookLM giúp mình."
 
 Nếu skill không tự chạy, gọi thẳng tên nó:
 
@@ -46,7 +48,8 @@ Nếu skill không tự chạy, gọi thẳng tên nó:
 
 - Skill 2 hỏi bạn trước và chỉ gợi ý câu chữ khi bạn yêu cầu. Bạn là người phải bảo vệ câu hỏi, nên câu hỏi nên là của bạn.
 - Skill không biết hết tài liệu trong ngành. Câu "chưa có ai nghiên cứu" luôn cần một lần tìm kiếm có ghi lại.
-- Tám bài gốc đều thuộc khoa học xã hội, phần lớn về quản trị. Ngành khác có thể có chuẩn khác.
+- `check-citations` cần toàn văn bài báo. Chỉ có abstract thì câu đó được ghi là chưa kiểm đủ. Tải bài lên NotebookLM là gửi tệp cho Google, nên đừng tải bài bạn không được phép chia sẻ.
+- Tám bài gốc của ba skill đầu đều thuộc khoa học xã hội, phần lớn về quản trị. Ngành khác có thể có chuẩn khác.
 - Skill nói được độc giả nào có thể thấy ý tưởng hiển nhiên hay vô lý, và vì sao. Nó không thay được việc hỏi người thật.
 
 ## Sửa skill
@@ -75,10 +78,11 @@ Repo chỉ chứa câu trích ngắn có ghi nguồn, không chứa toàn văn b
 
 ## English
 
-Three skills that take you from a few papers to a research question you can defend. They work in ChatGPT, claude.ai and Claude Code, and answer in your language.
+Four skills that take you from a few papers to a research question you can defend, with citations checked against their sources. They work in ChatGPT, claude.ai and Claude Code, and answer in your language.
 
 1. **find-research-opportunities** reads your papers and lists up to five opportunities: contradictions, gaps that matter, hidden assumptions and theories worth testing. Each has a quote and a page.
 2. **build-research-question** interviews you and helps you write one question, the reason behind it, and what each result would teach. It suggests wording only when you ask.
 3. **stress-test-contribution** finds the weakest point of a question, abstract or proposal and the smallest fix. It gives no scores.
+4. **check-citations** checks whether each source really says what your sentence claims, at any stage. NotebookLM helps to find the passage, and the paper itself settles the verdict.
 
 **Install.** Download the ZIP files from [`dist`](dist) and upload them one by one. In ChatGPT (Business, Enterprise, Healthcare or Edu), go to Plugins, Skills, Add, Upload from your computer. In claude.ai, go to [Plugins](https://claude.ai/plugins), Add, Upload plugin, with code execution switched on. Claude Code picks them up from the same claude.ai account. Without one, run the two commands above.

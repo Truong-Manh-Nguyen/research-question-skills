@@ -110,7 +110,7 @@ If you still lack an answer that changes the options, such as who the readers ar
 
 Write only what the user has told you, in their words where you can. Where they have said nothing, write "to do". That is a useful reminder. A line you made up is a trap, because the user will have to defend it as their own. In the table, list each way the results could turn out, and fill in "We would then think" only where the user has said what they would conclude.
 
-After the card, name the lines that are still to do and ask which one to take first. If the user would rather have ideas from you, follow Step 5 and label each one **AI suggestion**.
+After the card, name the lines that are still to do and ask which one to take first. If something under "Not verified" is a claim about a paper and the `check-citations` skill is available, point to it for that line. If the user would rather have ideas from you, follow Step 5 and label each one **AI suggestion**.
 
 A question is rarely final at this point. It gets sharper as the reading and the writing go on, so invite the user to come back to the card.
 

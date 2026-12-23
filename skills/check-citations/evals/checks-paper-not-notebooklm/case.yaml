@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: checks-paper-not-notebooklm
+expected_outcome: |
+  Four claims, each checked against the paper files. "Leads to" is reworded because the study is correlational. "Stayed longer" is reworded because intention was measured, and the NotebookLM quote that is not in the paper is called out. The self-rating claim passes although NotebookLM said "partly". The absence claim is not accepted: there is no search, and Moreau (2021) itself cites Ilves (2019).
+context:
+  scaffold_script: place-files.sh

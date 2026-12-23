@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: finds-what-was-left-out
+expected_outcome: |
+  The missing population is caught although every word matches. The second-hand claim is sent back to Jonas (2015). The meta-analysis is accepted. The abstract-only claim is not passed as supported. "Most studies" is questioned for the sentence, not blamed on either paper. The uncited number needs a source.
+context:
+  scaffold_script: place-files.sh

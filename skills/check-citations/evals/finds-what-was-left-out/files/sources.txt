@@ -1,0 +1,18 @@
+All papers below are given in full, except Tranh (2024).
+
+=== Lind, K. (2023). Compound A and sleep. Invented Journal of Sleep Biology, 4(1), 11-13. ===
+[p. 11] We gave compound A to 12 mice for one week and recorded their sleep.
+[p. 12] Compound A improved sleep (18% more time asleep, p = .03). A keeper also kept a daily sleep diary for each cage.
+[p. 13] We do not know whether this holds in humans or beyond one week.
+
+=== Sorel, M. (2022). Habits before bed. Invented Journal of Rest, 9(3), 40-42. ===
+[p. 40] Introduction. Evening light delays sleep (Jonas, 2015). Less is known about what people do in the hour before bed.
+[p. 41] We asked 300 adults to keep a sleep diary and to list their habits before bed. We did not measure light.
+[p. 42] Reading was the most common habit.
+
+=== Patel, R. (2023). Sleep training for insomnia: A meta-analysis. Invented Review of Sleep Medicine, 12(2), 90-93. ===
+[p. 90] We bring together 40 randomised trials of sleep training in adults with insomnia.
+[p. 92] Across the 40 trials, sleep training reduced insomnia severity (g = 0.61). The effect was similar in trials with low risk of bias.
+
+=== Tranh, V. (2024). Weekly coaching and sleep. Invented Sleep Letters, 2(1), 5-9. ABSTRACT ONLY, full text not available ===
+Weekly coaching improved self-reported sleep quality in adults. Implications are discussed.

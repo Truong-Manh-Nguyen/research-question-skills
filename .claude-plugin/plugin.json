@@ -1,11 +1,11 @@
 {
   "name": "research-question-skills",
-  "version": "1.0.0",
-  "description": "Three skills for developing research questions: find opportunities in papers, build a question from one of them, and stress-test the contribution. Based on eight papers about theory contribution.",
+  "version": "1.1.0",
+  "description": "Four skills for developing research questions: find opportunities in papers, build a question from one of them, stress-test the contribution, and check citations against their sources.",
   "author": {
     "name": "Truong-Manh-Nguyen",
     "url": "https://github.com/Truong-Manh-Nguyen"
   },
   "repository": "https://github.com/Truong-Manh-Nguyen/research-question-skills",
-  "keywords": ["research", "research-question", "problematization", "theory", "phd", "academic"]
+  "keywords": ["research", "research-question", "problematization", "theory", "phd", "academic", "citations", "notebooklm"]
 }

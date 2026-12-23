@@ -1,0 +1,11 @@
+Question 1 (source: Halden 2014): Mentoring leads newcomers to learn faster.
+Answer: Supported. "Having a mentor was positively associated with self-rated learning (r = .31)." [1]
+
+Question 2 (source: Halden 2014): Some studies ask newcomers to rate their own learning.
+Answer: Partly supported. "Newcomers rated their own learning on five items" [2]. However, one paper cannot show what "some studies" do.
+
+Question 3 (source: Moreau 2021): Newcomers with a mentor also stayed longer in the firm.
+Answer: Supported. "Mentored newcomers remained with the firm significantly longer than others." [3]
+
+Question 4 (both sources): No study has compared mentoring with written manuals.
+Answer: Correct. Neither Halden nor Moreau compares mentoring with written manuals.

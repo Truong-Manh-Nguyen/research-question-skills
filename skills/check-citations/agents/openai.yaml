@@ -1,0 +1,4 @@
+interface:
+  display_name: "Check citations"
+  short_description: "See if each source really says what you wrote"
+  default_prompt: "Use $check-citations to check whether the sources in my draft really say what I wrote."

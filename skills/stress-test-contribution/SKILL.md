@@ -99,6 +99,7 @@ The smallest fix is the least work that removes the problem: a source to check, 
 ## Keep the test fair
 
 - **You have not read everything either.** Do not answer "no study has..." with "yes, there are many" unless you can name one that you have checked. Write "this needs a search" and say where to look.
+- Cited papers you did not open go under "Not checked". If the `check-citations` skill is available, name it there.
 - Mark anything that comes from general knowledge as "from general knowledge, not checked".
 - Do not give scores, acceptance odds or journal predictions. They look exact and mean nothing here.
 - You can say which reader would probably call it obvious and why. You cannot settle it. Suggest someone from that audience to ask (Alvesson & Sandberg 2011: 259).
