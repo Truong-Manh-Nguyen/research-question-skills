@@ -1,0 +1,22 @@
+All papers below are given in full.
+
+=== Varga, L., & Holt, D. (2006). What a default tells you. Invented Psychology Letters, 11(4), 300-306. ===
+[p. 301] In two experiments, participants read the default option as a hint about what the policy maker recommends.
+[p. 305] Presumably, people who are unsure of what they want will be easier to influence than people with firm views. Our experiments did not measure how firm people's views were.
+
+=== Kos, M. (2024). Speaking or typing? Invented Survey Methods, 3(1), 12-25. ===
+[p. 14] We invited 800 people and assigned them at random, 400 to a spoken and 400 to a written version.
+[p. 17] Spoken version: 310 of the 400 opened it and 260 completed it. Written version: 395 opened it and 392 completed it. Completion among those invited was 65% and 98%.
+
+=== Duarte, P., Singh, A., & Lee, J. (2025). VoiceCheck: Testing spoken assistants. Invented Proceedings of Speech Systems, 88-101. ===
+[p. 92] A judge gives each answer 1 to 5 points by comparing it with the instruction without hesitation. There are no points for noticing a hesitation.
+[p. 96] When "uh" and "um" were added to the instructions, the average score of the assistants fell from 3.7 to 3.4.
+[p. 100] Limitations. Our test treats hesitation as noise. It does not cover cases in which hesitation tells the assistant something useful.
+
+=== Ferro, G. (2018). A corpus of booking dialogues. Invented Language Resources, 5(2), 51-63. ===
+[p. 53] Two paid workers wrote each dialogue. One played a hotel customer and followed a list of goals, the other played the clerk.
+[p. 58] The customer mentioned a budget in 9% of the dialogues.
+
+=== Hale, R. (2022). Commuters and their phones. Invented Mobility Studies, 14(3), 77-90. ===
+[p. 80] We surveyed 1,200 commuters in three cities.
+[p. 83] In the week before the survey, 41% had used a voice assistant, by their own account.

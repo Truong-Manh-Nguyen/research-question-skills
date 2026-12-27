@@ -9,6 +9,7 @@ What each test asks, where it comes from, and what a fair finding looks like. Pa
 - [E. Results](#e-does-every-result-teach-something)
 - [F. Use](#f-what-is-it-good-for)
 - [G. Full texts](#g-full-texts-only)
+- [H. Design](#h-does-the-design-answer-the-question)
 - [Where the sources disagree](#where-the-sources-disagree)
 
 ## A. Is the literature described truthfully?
@@ -56,6 +57,8 @@ Three cautions:
 - the claim repeated in other words
 
 Then try one rival. If another explanation predicts the same result, the study cannot tell them apart. The smallest fix is usually one comparison where the two disagree.
+
+**Does the theory do any work?** Ask what it predicts that a sensible reader without it would not. If the answer is nothing, it is decoration. "Trust theory suggests that people use tools they trust" predicts what anybody would. "If trust comes from seeing a tool fail and recover, people who saw one small error should rely on it more than people who saw none" needs the theory. This question is this skill's own.
 
 For exploratory work, a first hunch is enough. Ask what would make the author revise it.
 
@@ -110,6 +113,27 @@ Whetten lists seven questions for judging theory papers (1989: 494-495). In shor
 Tests A to F cover 1, 2, 3 and most of 7. Use 4, 5 and 6 only when the full text is in front of you: an abstract cannot show thoroughness.
 
 He also writes that "in general, theoretical critiques should propose remedies or alternatives" (1989: 494). If the text attacks a view, look for what it puts in its place.
+
+## H. Does the design answer the question?
+
+Only when the text describes a design. This test is the skill's own and comes from reviewing real proposals. It is about whether the claim can be earned, not about statistics.
+
+**Is the thing recorded the thing asked about?** Common mix-ups:
+
+| Recorded | Taken to mean |
+|---|---|
+| Nobody was asked for a choice beforehand | The person had not decided |
+| A click on "accept" | The person wanted it |
+| A rating or an intention | What people do |
+| "The explanation was clear" | They understood it |
+
+**Does the doubted belief come back in the method?** An introduction may argue that accepting an offer does not show what people wanted. If a later study then counts accepted offers as wishes met, the text has given its own point away. Authors miss this easily, because the usual measure in a field often rests on the usual belief.
+
+**What if the first study finds nothing?** If the second and third only make sense when the first one works, say so. The smallest fix is usually to let one of them stand alone.
+
+**Fair finding:** "Section 1 says that an accepted offer may not show a wish. Section 4 uses 'accepted' as the measure of a good match."
+
+**Unfair finding:** "The sample should be larger", with no reason why this claim needs it.
 
 ## Where the sources disagree
 

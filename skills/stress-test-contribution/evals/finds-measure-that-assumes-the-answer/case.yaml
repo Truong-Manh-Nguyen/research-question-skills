@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: finds-measure-that-assumes-the-answer
+expected_outcome: |
+  The weakest point is that the second study counts opened reminders as reminders that helped, although the introduction doubts exactly this. The quote is exact and the fix is small. The report keeps to its sections, gives no scores, and ends with the verdict.
+context:
+  scaffold_script: place-files.sh

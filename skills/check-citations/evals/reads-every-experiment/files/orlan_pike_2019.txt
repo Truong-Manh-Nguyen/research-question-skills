@@ -1,0 +1,8 @@
+=== Orlan, T., & Pike, S. (2019). Suggestions in the aisle. Invented Journal of Consumer Choice, 7(2), 201-219. Full text ===
+[p. 201] Abstract. Stores suggest products. We ask whether suggestions move shoppers and whether planning helps. In three experiments, suggestions moved choices, even when the suggested product was worse. We discuss what this means for shoppers.
+[p. 204] Experiment 1. 143 shoppers in a mock store were randomly assigned to plan a meal first or not, and to see a suggestion or not.
+[p. 206] Shoppers who saw a suggestion chose the suggested product more often (46%) than shoppers who saw none (21%), p < .001. The effect of the suggestion did not differ significantly between shoppers who had planned and those who had not (p = .31). With this sample we could not have detected a moderate difference reliably.
+[p. 209] Experiment 2. 210 shoppers chose between products that differed only in price. The suggestion worked equally well for cheap and expensive products.
+[p. 213] Experiment 3. 188 shoppers first chose ten times among the same four products, or did not. Then all saw a suggestion that was described either as coming from an expert or as random.
+[p. 214] Without the ten earlier choices, the expert suggestion moved more shoppers than the random one (39% against 18%). After ten earlier choices among the same products, the two no longer differed (20% and 19%).
+[p. 217] General discussion. Experience with the same options may remove the extra pull of an expert label. A single plan, as in Experiment 1, may not be enough.

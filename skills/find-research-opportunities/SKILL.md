@@ -16,7 +16,7 @@ Write in the user's language, headings included. Keep quotations in the original
 
 ## What you need
 
-- **Papers.** Finding assumptions takes in-depth reading of a few key texts, backed by broader reading around them (Alvesson & Sandberg 2011: 256). Three to eight papers is a workable number. Good choices are a study that set the direction of the field plus later work that builds on it, an authoritative review, or a few recent and influential pieces.
+- **Papers.** Finding assumptions takes in-depth reading of a few key texts, backed by broader reading around them (Alvesson & Sandberg 2011: 256). Three to eight papers is a workable number. Good choices are a study that set the direction of the field plus later work that builds on it, an authoritative review, or a few recent and influential pieces. With a long list of results, start from a recent review, go back to the theory it rests on and forward to the newest studies, and name about five papers to read first, each with one line on why. Say which are preprints.
 - **Audience.** Which readers should care: a field, a journal, a supervisor, a programme.
 
 Ask only for what is missing, and start with what you have.
@@ -75,6 +75,8 @@ If a record fails, move it to "Considered and dropped". That list is useful to t
 
 For each opportunity you keep, say in a sentence where the doubt comes from. Applying another school's ready-made view mainly repeats that school's own assumptions (Alvesson & Sandberg 2011: 252). It can still be a useful application, so call it that. If the opportunity flatters a theory or result the user already favours, say that too.
 
+Then try to lose it. Search once for the paper that already answers it, and name the closest one you find, with what it leaves open. An opportunity that disappears now costs an hour. One that disappears in an interview costs more. Ask as well whether the data it needs can really be had by this user: a question nobody can study yet is a note for later.
+
 ## Step 6. Report
 
 ```markdown
@@ -88,7 +90,7 @@ For each opportunity you keep, say in a sentence where the doubt comes from. App
 - **Open:** what is unresolved or doubtful, and why
 - **Why it matters:** who would think or act differently if this were settled
 - **Unsure:** what could make this opportunity disappear
-- **Next check:** the paper, search or person to consult
+- **Next check:** the paper, search, data access or person to consult first
 (for a hidden assumption, add its full record)
 
 ## Considered and dropped
@@ -111,4 +113,5 @@ If at least one survives, end by asking which one the user wants to develop. Tha
 - Give the printed page. If there is none, give the section and paragraph, or the PDF page marked as such. Never guess a page number.
 - Use quotation marks only for words copied from a page you read.
 - Mark anything that comes from general knowledge as "from general knowledge, not checked".
-- Do not score opportunities or predict publication. Whether readers find one interesting is a question for readers: suggest one or two people from the audience to try it on (Alvesson & Sandberg 2011: 259).
+- Do not score opportunities on your own initiative, and never predict publication. Whether readers find one interesting is a question for readers: suggest one or two people from the audience to try it on (Alvesson & Sandberg 2011: 259).
+- If the user asks for scores and names the criteria, give each score with its reason. List fatal problems apart from the total (already answered, no data, cannot be measured), because a high score elsewhere does not cancel one. Say that the numbers help to compare these few ideas and measure nothing else.

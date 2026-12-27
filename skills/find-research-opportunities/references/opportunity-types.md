@@ -44,6 +44,17 @@ Pick the mildest one that your evidence supports. That advice is this skill's, n
 
 **Test it.** Say what result would count against the theory. If every result could be explained away, it is not a test yet.
 
+**Find out how far the theory has already come.** An old theory on a new question is only an opportunity in some of these cases. The table is this skill's own.
+
+| What the search shows | What it means |
+|---|---|
+| Nobody on this question cites it | Open, if you can say what it predicts here that current work does not |
+| It is cited, but its prediction was never tested here | Often the best case: authors already rely on it |
+| Tested here and supported | Open only for a new condition, with a reason why it might fail there |
+| Tested here and contradicted | Read those studies first. The conflict may be the opportunity |
+
+"Cited" and "tested" look alike in an abstract. Open the paper to tell them apart.
+
 | Weak | Better |
 |---|---|
 | We test whether feedback theory applies to nurses. | If feedback works by showing mistakes, the gain should vanish where workers already see their mistakes. If it works through attention from the boss, it should not. |

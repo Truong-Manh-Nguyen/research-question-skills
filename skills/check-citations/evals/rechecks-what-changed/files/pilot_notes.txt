@@ -1,0 +1,7 @@
+Pilot, 200 recorded calls, script count_names.py, run once.
+
+No option named: 120 calls
+Exactly one option named: 60 calls
+Several options named: 20 calls
+
+Share naming exactly one: 60 / 80 = 75%

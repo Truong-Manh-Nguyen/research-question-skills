@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: out-of-what-and-who-tested
+expected_outcome: |
+  The presumption is not passed off as a finding. The 65% is moved to the right group (those invited, not those who opened it). "Costs nothing" is not accepted, because the paper measured a loss. "Hotel customers" becomes people who played customers. The commuter sentence passes unchanged.
+context:
+  scaffold_script: place-files.sh

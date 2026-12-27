@@ -20,7 +20,7 @@ Write in the user's language, headings included. Keep quotations in the original
 |---|---|
 | One question | A, B, D, E, and C if a reason is given |
 | Abstract, introduction or short pitch | A to F |
-| Full proposal, chapter or paper | A to G |
+| Full proposal, chapter or paper | A to H |
 
 What a short text has no room for is not a weakness. One question cannot show its literature, sample or method, so those go under "Not checked".
 
@@ -42,11 +42,12 @@ Doing this first keeps you from attacking a claim the author did not make.
 
 - **A. Is the literature described truthfully?** List every sentence that says what others found, believe or never studied. Does each have a source, a quote or a search behind it? "No study has" and "researchers assume" need one.
 - **B. Who would find this worth knowing?** For the named audience, would it be obvious (they already believe it), irrelevant (it touches nothing they believe) or absurd (it denies everything they believe)?
-- **C. Is there a reason why?** A mechanism, not a list of variables, a theory's name or a row of citations. Is there another explanation that predicts the same result?
+- **C. Is there a reason why?** A mechanism, not a list of variables, a theory's name or a row of citations. Is there another explanation that predicts the same result? If the theory were taken out, would any prediction change?
 - **D. Does the new variable or setting change anything?** What does it do to the explanation? What about the new setting suggests that the theory might not hold there?
 - **E. Does every result teach something?** What would count against the claim? If each outcome can be explained away, or only one outcome is welcome, the study cannot surprise its author.
 - **F. What is it good for?** Look separately at how new it is, how it helps other researchers, and how it helps people outside research. It does not need all three.
 - **G. Full texts only.** Is the argument complete, is it clear, why now, and who cares?
+- **H. Texts with a design only.** Is what the study records the thing the question asks about? Does the method lean on the belief that the introduction doubts? Is a later study worth anything if the first one finds nothing?
 
 A passing test needs no comment. An inapplicable test is not a fail.
 
@@ -56,7 +57,7 @@ Pick the one that would still sink the work if everything else were fixed. When 
 
 1. The claim about the literature is wrong or has nothing behind it.
 2. There is no reason why.
-3. No result could change anyone's mind.
+3. No result could change anyone's mind, or the study records something other than what the question asks about.
 4. The audience would shrug.
 5. Scope or wording.
 
@@ -99,6 +100,7 @@ The smallest fix is the least work that removes the problem: a source to check, 
 ## Keep the test fair
 
 - **You have not read everything either.** Do not answer "no study has..." with "yes, there are many" unless you can name one that you have checked. Write "this needs a search" and say where to look.
+- **Ask for the closest study.** Which paper comes nearest to making this one unnecessary, and did the author read all of its experiments? If you know one only by its title, say so and leave it for the user to open.
 - Cited papers you did not open go under "Not checked". If the `check-citations` skill is available, name it there.
 - Mark anything that comes from general knowledge as "from general knowledge, not checked".
 - Do not give scores, acceptance odds or journal predictions. They look exact and mean nothing here.

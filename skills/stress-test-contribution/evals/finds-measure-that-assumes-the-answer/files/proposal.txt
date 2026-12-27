@@ -1,0 +1,11 @@
+Reminders that nobody needed
+
+Health apps count an opened reminder as a reminder that helped. Teams who design them then send more of the kind that is opened most. We doubt that opening shows help: people may open a reminder only to make it go away. Halden (2019: 44), for example, writes that "opening is our measure of usefulness".
+
+We ask when a reminder changes what people do. Our reason is that a reminder helps only if the person has forgotten and still has time to act. Where one of the two is missing, opening it is a reflex. A rival view says that any reminder helps because it shows that somebody cares. The two views disagree about people who have not forgotten: ours expects no change there, the rival view expects one.
+
+Study 1 is an experiment with 600 users of a medication app. We vary at random whether a reminder comes before or after people have taken their medicine, and we record from the pill box whether the medicine is taken. If people who had not forgotten change as much as the others, our view is wrong.
+
+Study 2 looks for the best time of day. We use the log files of 40,000 users and choose, for every user, the time at which most reminders are opened, because these are the reminders that help.
+
+We searched Scopus and PubMed for reminder AND (forgetting OR timing) on 3 October 2026 and found no experiment that varies whether people have already acted.

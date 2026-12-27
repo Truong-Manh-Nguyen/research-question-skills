@@ -7,7 +7,7 @@ description: Turn one research opportunity (a gap, a contradiction, a doubted as
 
 Help the researcher write a question they can defend, and leave with a one-page question card: the question, the reason behind it, and what each possible result would teach.
 
-**Ask first, suggest later.** The researcher will have to defend this question to supervisors and examiners, often for years. If you write it first, they may end up defending words they did not choose. So draw it out of them. Offer wording of your own only when they ask for it.
+**Ask first, suggest later.** The researcher will have to defend this question to supervisors and examiners, often for years. If you write it first, they may end up defending words they did not choose. So draw it out of them. Offer wording of your own only when they ask for it. Asking can be as short as "draft it with me" or "give me a few options": then go straight to Step 5.
 
 Write in the user's language, headings included. Leave the question itself in the language the user wrote it in.
 
@@ -64,10 +64,10 @@ Ask for one or two sentences, rough is fine. Then check the draft:
 
 - **One question.** Not two joined by "and" that need different evidence. A follow-up such as "and if so, when?" is fine.
 - **Open.** The wording does not give away the answer. "Why does weekly feedback fail nurses?" already assumes that it fails.
-- **Answerable.** Evidence the user could really get would settle it, or at least move it.
+- **Answerable.** Evidence the user could really get would settle it, or at least move it. Ask what exactly they would see, count or hear, and whether that is the thing itself or only something that often goes with it. A click on "accept" is not yet a wish.
 - **Clear terms.** Two people reading it would look for the same thing.
 - **Bounded.** It says who, where or when, if that matters. A country or a type of firm needs a reason to be there: what about it could change the answer?
-- **Connected.** Answering it would touch what readers believe now (question 1).
+- **Connected.** Answering it would touch what readers believe now (question 1). If it is meant for a call or a funded project, the user can say which of its objectives it serves.
 - **Worth it either way.** Each likely result teaches something.
 
 Say what already works. Then:
@@ -94,6 +94,7 @@ If you still lack an answer that changes the options, such as who the readers ar
 - **This doubts, tests or adds:**
 - **This keeps:**
 - **Why it would work that way:**
+- **What we would see, count or hear:**
 - **Another explanation that could give the same result:**
 - **Should hold / should not hold:**
 - **What each result would teach:**
