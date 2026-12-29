@@ -45,7 +45,7 @@ Check feasibility against the user's actual constraints. When public archival da
 
 ## Work from a common practice to a defensible claim
 
-Adapted from [Truong et al. (2026), ``1 and 4, pp. 20–22](https://aclanthology.org/2026.aacl-tutorials.3.pdf). This is a tutorial. Treat its six questions as prompts to investigate, never as evidence of how many researchers hold a belief.
+Adapted from [Truong et al. (2026), §§1 and 4, pp. 20–22](https://aclanthology.org/2026.aacl-tutorials.3.pdf). This is a tutorial. Treat its six questions as prompts to investigate, never as evidence of how many researchers hold a belief.
 
 1. State the actual observation and the claim someone draws from it. Locate a source for the link or call it a hypothetical use.
 2. Say when the link is reasonable. Preserve the strongest narrow claim the evidence supports.
@@ -56,7 +56,7 @@ Choose a relevant question. Do several scores share the target or a nuisance fac
 
 ## Three ways to challenge a premise
 
-**Counterexample.** [Baan et al. (2022), ``3–5, Table 1](https://aclanthology.org/2022.emnlp-main.124.pdf) ask what a metric should say about an oracle that returns the observed vote proportions. It always predicts the observed majority but has majority-based ECE of 0.25 on ChaosNLI-SNLI. The conflict arises when the intended target is the distribution of votes. Try a similar ideal case before criticising a metric. A majority decision can itself be a legitimate target.
+**Counterexample.** [Baan et al. (2022), §§3–5, Table 1](https://aclanthology.org/2022.emnlp-main.124.pdf) ask what a metric should say about an oracle that returns the observed vote proportions. It always predicts the observed majority but has majority-based ECE of 0.25 on ChaosNLI-SNLI. The conflict arises when the intended target is the distribution of votes. Try a similar ideal case before criticising a metric. A majority decision can itself be a legitimate target.
 
 **Scope of an existing technique.** [Afli and Frank (2026), pp. 42442–42448, Appendix B](https://aclanthology.org/2026.findings-emnlp.1992.pdf) name HTEB as their closest empirical precursor. They organise existing techniques into a configurable protocol connecting a construct, item generation, validated transformations, repeated evaluation and reporting. Their SQuAD comparison shows how to report uncertainty even when rankings remain largely stable. For an integration claim, specify the inference enabled by connecting the parts, what the closest protocol already covers, and which observation would show that the extra work adds little. Attributing the comparison to these authors does not independently verify priority over HTEB.
 
@@ -64,4 +64,4 @@ Choose a relevant question. Do several scores share the target or a nuisance fac
 
 A hypothetical user might assume the same recommendation survives when validation votes also cost money. A rival explanation is that noisier selection changes which allocation wins. Compare allocations with the same total development budget on a common untouched test set. Report how precisely a stable result bounds any change in performance. A reversal would qualify an allocation decision. Neither outcome refutes the original conditional result.
 
-[Zhang, Gong and Choi (2021), `2, `4.4 and Tables 2, 4 and 11](https://aclanthology.org/2021.emnlp-main.601.pdf) already compare alternative ways of distributing training labels. Their Table 11 gives a concrete 6,000-label example. Search further for joint validation budgets, selection under noisy labels and allocation across items before treating the new comparison as open. These readings illustrate how to reason about overlap. They do not establish priority.
+[Zhang, Gong and Choi (2021), §2, §4.4 and Tables 2, 4 and 11](https://aclanthology.org/2021.emnlp-main.601.pdf) already compare alternative ways of distributing training labels. Their Table 11 gives a concrete 6,000-label example. Search further for joint validation budgets, selection under noisy labels and allocation across items before treating the new comparison as open. These readings illustrate how to reason about overlap. They do not establish priority.

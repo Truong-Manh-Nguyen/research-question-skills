@@ -45,6 +45,19 @@ def check_case(case):
             yield f"{path.relative_to(ROOT)} needs a header and body"
 
 
+def check_section_signs():
+    """Find section signs (U+00A7) that were turned into backticks before a number."""
+    texts = [ROOT / "README.md", *(ROOT / "docs").rglob("*.md"), *SKILLS.rglob("*.md")]
+    for path in sorted(texts):
+        fenced = False
+        for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+            if line.lstrip().startswith("```"):
+                fenced = not fenced
+            # Closed inline code such as `1.3.0` is fine. A number left open is not.
+            elif not fenced and re.search(r"`\d[^`\s]*(?=\s|$)", line):
+                yield f"{path.relative_to(ROOT).as_posix()}:{number} has a backtick where a section sign belongs"
+
+
 def main():
     errors = []
     plugin = ROOT / ".claude-plugin"
@@ -52,6 +65,7 @@ def main():
     market = json.loads((plugin / "marketplace.json").read_text(encoding="utf-8"))
     if metadata["name"] not in [p["name"] for p in market["plugins"]]:
         errors.append("Plugin is missing from marketplace")
+    errors.extend(check_section_signs())
     folders = sorted(p for p in SKILLS.iterdir() if p.is_dir())
     if not folders or {f.name for f in folders} != {z.stem for z in DIST.glob("*.zip")}:
         errors.append("Skill directories and distribution archives must match")

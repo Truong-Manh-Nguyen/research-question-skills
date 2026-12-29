@@ -31,16 +31,16 @@ Name a simple credible comparator first and a stronger matched comparator if one
 
 ## When the critique depends on a benchmark
 
-Use the narrowest applicable check. [Afli and Frank (2026), ``2–7, Appendices B–C](https://aclanthology.org/2026.findings-emnlp.1992.pdf) distinguish uncertainty within a fixed setup from sensitivity to changes in that setup.
+Use the narrowest applicable check. [Afli and Frank (2026), §§2–7, Appendices B–C](https://aclanthology.org/2026.findings-emnlp.1992.pdf) distinguish uncertainty within a fixed setup from sensitivity to changes in that setup.
 
 - A claim about one fixed test can stand on that test. For a transfer claim, identify one relevant change, hold other factors fixed where possible, and justify why it still measures the same construct. For a rewritten QA item the answer should remain valid. For a changed logic puzzle a verifier can certify a different unique answer.
 - Track accepted variants, unchanged fallbacks and model failures separately. Resample the independent parent unit, keeping paired conditions together. Repeated runs quantify run variation. They do not create new independent source items.
 - In the SQuAD example, overall rankings were stable. The five paired intervals for the highlighted pair all included zero (Tables 4–5). An observed rank swap cannot by itself establish superiority. Report the range of plausible changes and the decision it would affect.
 - If the user rules out new participants, prefer tasks with independently checkable answers or existing validation evidence. Automated checks may only verify surface properties. Name any remaining semantic uncertainty.
 
-For deployment claims apply [Truong et al. (2026), `4, C4–C6](https://aclanthology.org/2026.aacl-tutorials.3.pdf). Compare both the evaluated system and the measured outcome to what would be deployed. Consider an optimisation that raises the metric while leaving the intended outcome unchanged, and ask which groups the average represents. Describe these as possible mechanisms until tested.
+For deployment claims apply [Truong et al. (2026), §4, C4–C6](https://aclanthology.org/2026.aacl-tutorials.3.pdf). Compare both the evaluated system and the measured outcome to what would be deployed. Consider an optimisation that raises the metric while leaving the intended outcome unchanged, and ask which groups the average represents. Describe these as possible mechanisms until tested.
 
-For disagreement claims, check the comparator already studied. [Kohli (2026), `6 and Appendices G–I](https://aclanthology.org/2026.pandora-1.4.pdf) includes a vote holdout, Dirichlet smoothing and an analysis of Dawid–Skene on DICES. If only per-item frequencies are available, splitting votes cannot establish generalisation to previously unseen people. A claim about new raters requires linked identifiers or another independently sampled panel. An improvement against a vote distribution alone cannot settle which latent truth model is correct.
+For disagreement claims, check the comparator already studied. [Kohli (2026), §6 and Appendices G–I](https://aclanthology.org/2026.pandora-1.4.pdf) includes a vote holdout, Dirichlet smoothing and an analysis of Dawid–Skene on DICES. If only per-item frequencies are available, splitting votes cannot establish generalisation to previously unseen people. A claim about new raters requires linked identifiers or another independently sampled panel. An improvement against a vote distribution alone cannot settle which latent truth model is correct.
 
 ## E and F. Could a loss or tie change anything?
 

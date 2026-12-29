@@ -17,7 +17,7 @@ Hướng dẫn này vận dụng *problematization* vào nghiên cứu AI thực
 
 ### 1. Giữ lại phần đúng của kết luận
 
-[Sang Truong, Serena Wang, Rodolfo Corona & Sanmi Koyejo (2026). A Tutorial on Measurement Science for Language Model Evaluation](https://aclanthology.org/2026.aacl-tutorials.3.pdf) · Tutorial, tr. 20–26, nhất là `1 và `4.
+[Sang Truong, Serena Wang, Rodolfo Corona & Sanmi Koyejo (2026). A Tutorial on Measurement Science for Language Model Evaluation](https://aclanthology.org/2026.aacl-tutorials.3.pdf) · Tutorial, tr. 20–26, nhất là §1 và §4.
 
 Tác giả phân biệt sai số do lấy mẫu với sai lệch do xác định sai mục tiêu. Họ lần lượt xét sáu vấn đề gồm tổng hợp benchmark, so sánh trên tập câu hỏi khác nhau, chuyển ngữ, triển khai, động lực tối ưu điểm và giới hạn của tập kiểm thử kín. Mỗi lần, họ xác định phần hợp lý của nhận định, điều kiện khiến nó thất bại và cách kết luận có căn cứ hơn.
 
@@ -25,7 +25,7 @@ Tác giả phân biệt sai số do lấy mẫu với sai lệch do xác định
 
 ### 2. Kiểm tra giá trị của việc kết hợp những kỹ thuật đã có
 
-[Haithem Afli & Manuel Frank (2026). The Benchmark Is Not the Construct: Toward Distribution-Based Evaluation in NLP](https://aclanthology.org/2026.findings-emnlp.1992.pdf) · Position paper có hai minh hoạ, tr. 42441–42465, nhất là `4–6 và Phụ lục B–C.
+[Haithem Afli & Manuel Frank (2026). The Benchmark Is Not the Construct: Toward Distribution-Based Evaluation in NLP](https://aclanthology.org/2026.findings-emnlp.1992.pdf) · Position paper có hai minh hoạ, tr. 42441–42465, nhất là §4–6 và Phụ lục B–C.
 
 Tác giả ghi nhận HTEB là tiền nhiệm thực nghiệm gần nhất theo đánh giá của họ. Đóng góp họ đề xuất là liên kết định nghĩa năng lực, cách tạo mẫu, biến đổi hợp lệ, đánh giá lặp và báo cáo theo phạm vi kết luận. Một bootstrap trên tập cố định không thể tự trả lời điều gì sẽ xảy ra nếu đổi cách đặt câu hỏi.
 
@@ -35,7 +35,7 @@ Với 14 mô hình, 3.000 câu hỏi từ 1.000 đoạn SQuAD và sáu lượt c
 
 ### 3. Dùng phản ví dụ để kiểm tra metric
 
-[Joris Baan, Wilker Aziz, Barbara Plank & Raquel Fernández (2022). Stop Measuring Calibration When Humans Disagree](https://aclanthology.org/2022.emnlp-main.124.pdf) · EMNLP, tr. 1892–1915, `3–5, Bảng 1 và Phụ lục C.
+[Joris Baan, Wilker Aziz, Barbara Plank & Raquel Fernández (2022). Stop Measuring Calibration When Humans Disagree](https://aclanthology.org/2022.emnlp-main.124.pdf) · EMNLP, tr. 1892–1915, §3–5, Bảng 1 và Phụ lục C.
 
 Nếu mục tiêu là tái tạo phân phối phiếu quan sát, một oracle trả đúng phân phối ấy phải đạt sai số bằng 0. Trên ChaosNLI-SNLI, oracle đạt DistCE bằng 0 nhưng ECE theo nhãn đa số bằng 0,25. Hai phép đo có đích khác nhau. Nhãn đa số vẫn có thể phù hợp khi quyết định đa số chính là mục tiêu.
 
@@ -43,9 +43,9 @@ Nếu mục tiêu là tái tạo phân phối phiếu quan sát, một oracle tr
 
 ### 4. Đọc đúng đối chứng trước khi tuyên bố trùng đề tài
 
-[Shujian Zhang, Chengyue Gong & Eunsol Choi (2021). Learning with Different Amounts of Annotation: From Zero to Many Labels](https://aclanthology.org/2021.emnlp-main.601.pdf) · EMNLP, tr. 7620–7632, `2, `4.4–4.5 và Phụ lục C–D.
+[Shujian Zhang, Chengyue Gong & Eunsol Choi (2021). Learning with Different Amounts of Annotation: From Zero to Many Labels](https://aclanthology.org/2021.emnlp-main.601.pdf) · EMNLP, tr. 7620–7632, §2, §4.4–4.5 và Phụ lục C–D.
 
-Bài dùng lại dữ liệu có sẵn để xét cách phân bổ nhãn huấn luyện. Bảng 11 đối chiếu 6.000 mẫu mỗi mẫu một nhãn với 1.000 mẫu một nhãn cộng 500 mẫu mỗi mẫu mười nhãn. `4.4 còn thử 1.000 mẫu một nhãn so với 500 mẫu hai nhãn. Câu hỏi chung về độ rộng và độ sâu đã có đối chứng trực tiếp.
+Bài dùng lại dữ liệu có sẵn để xét cách phân bổ nhãn huấn luyện. Bảng 11 đối chiếu 6.000 mẫu mỗi mẫu một nhãn với 1.000 mẫu một nhãn cộng 500 mẫu mỗi mẫu mười nhãn. §4.4 còn thử 1.000 mẫu một nhãn so với 500 mẫu hai nhãn. Câu hỏi chung về độ rộng và độ sâu đã có đối chứng trực tiếp.
 
 **Vận dụng.** Kiểm tra số liệu từng bảng. Ở [Bảng 10](https://aclanthology.org/2021.emnlp-main.601.pdf#page=13), phép tính của chúng tôi từ hai dòng in trên trang cho 130K + 0,5K × 20 = 140K và 145K + 5K × 5 = 170K. Chú thích ghi 150K mỗi dòng. Cần đối chiếu mã hoặc đính chính mới biết cấu hình thực chạy. Không dùng riêng điểm này để bác bỏ các bảng khác.
 
@@ -59,7 +59,7 @@ Trên ChaosNLI, với DeBERTa và mười phiếu huấn luyện mỗi mục, B�
 
 ### 6. Xác định loại đóng góp trước khi yêu cầu bằng chứng
 
-[Moritz Herrmann et al. (2024). Position: Why We Must Rethink Empirical Research in Machine Learning](https://proceedings.mlr.press/v235/herrmann24b.html) · ICML, `2–5 và Glossary, trang PDF 19–20.
+[Moritz Herrmann et al. (2024). Position: Why We Must Rethink Empirical Research in Machine Learning](https://proceedings.mlr.press/v235/herrmann24b.html) · ICML, §2–5 và Glossary, trang PDF 19–20.
 
 Tác giả phân biệt khám phá để hiểu hiện tượng với khám phá trong quá trình phát triển phương pháp. Họ đặt khám phá và kiểm chứng trên một phổ, đồng thời bảo vệ vai trò của so sánh trung lập và lặp lại nghiên cứu. Chạy lại đúng mã và dữ liệu chỉ kiểm tra được một phần của độ tin cậy.
 
