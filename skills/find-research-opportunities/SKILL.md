@@ -1,6 +1,6 @@
 ---
 name: find-research-opportunities
-description: Read a small set of papers and find research opportunities worth pursuing, such as contradictions, gaps that matter, hidden assumptions and theories worth testing, each tied to a quoted passage and page. Use this whenever someone shares papers, a literature review or a topic and asks for a research gap, what a field takes for granted, what to study next after reading them, how to problematize a literature, or whether these papers leave a gap open, even if they only say "find me a gap". Also for Vietnamese requests such as "tìm khoảng trống nghiên cứu", "tìm giả định ngầm", "mấy bài này còn thiếu gì", "nên nghiên cứu gì tiếp". Returns a short list of opportunities to choose from, not a finished research question. Not for plain summaries, for writing a literature review, for turning a gap already chosen into a question, or for judging the gap claim in a draft the user wrote.
+description: Read a small set of papers and find research opportunities worth pursuing, such as contradictions, gaps that matter, hidden assumptions and theories worth testing, each tied to a quoted passage and page. Use this whenever someone shares papers, a literature review or a topic and asks for a research gap, what a field takes for granted, what to study next after reading them, how to problematize a literature, or whether these papers leave a gap open, even if they only say "find me a gap". Also for Vietnamese requests such as "tìm khoảng trống nghiên cứu", "tìm giả định ngầm", "mấy bài này còn thiếu gì", "nên nghiên cứu gì tiếp". Includes empirical AI, ML and NLP papers with overlapping benchmarks. Returns a short list of opportunities to choose from, not a finished research question. Not for plain summaries, for writing a literature review, for turning a gap already chosen into a question, or for judging the gap claim in a draft the user wrote.
 ---
 
 # Find research opportunities
@@ -27,13 +27,17 @@ Ask only for what is missing, and start with what you have.
 
 ## Step 1. Log what you read
 
-For each paper, note full text, part (which part) or abstract only. Make no claim about a part you did not read.
+For each paper, give the verified title, author, year, primary link or DOI when available and access level (full text, sections read, or [Abstract/Snippet only]). Make no claim about a part you did not read.
 
 ## Step 2. Make a card for each paper
 
 Note the question, the main claim, the explanation behind the claim, the evidence (design, sample, setting, how the key things were measured) and the limits the authors admit, with page numbers.
 
 Look hardest at the last two. Assumptions tend to hide in how things were measured, and the authors may already concede them among the limits.
+
+**When a paper is close to the proposed idea**, compare the specific claim, target, explanation and evidence. A paper can settle a result, supply the baseline for a new test and leave a premise open at the same time. Record which part it actually settles. A different dataset or model alone gives no reason for a different answer.
+
+For empirical AI, NLP, data mining or a computational measure in social science, read `references/empirical-ai.md` now. In the existing entry show when the claim holds, where it could break and which narrower claim survives. Use only checks relevant to that inference. Carry any data, model or participant restrictions forward.
 
 ## Step 3. Look for four kinds of opportunity
 
@@ -75,7 +79,7 @@ If a record fails, move it to "Considered and dropped". That list is useful to t
 
 For each opportunity you keep, say in a sentence where the doubt comes from. Applying another school's ready-made view mainly repeats that school's own assumptions (Alvesson & Sandberg 2011: 252). It can still be a useful application, so call it that. If the opportunity flatters a theory or result the user already favours, say that too.
 
-Then try to lose it. Search once for the paper that already answers it, and name the closest one you find, with what it leaves open. An opportunity that disappears now costs an hour. One that disappears in an interview costs more. Ask as well whether the data it needs can really be had by this user: a question nobody can study yet is a note for later.
+Then try to lose it. If search is available and permitted, look for the closest test, including under other names and in follow-up studies. Check the experiments and appendices that could settle the point. Otherwise limit the comparison to the material available. Distinguish an explicit limitation, an inferred premise and an actual test. Withdraw a claim to be first when the prior test establishes the same result. Keep a replication only if there is a reason to repeat it. Check whether the user can actually obtain the data and what that evidence could establish.
 
 ## Step 6. Report
 
@@ -87,10 +91,11 @@ Then try to lose it. Search once for the paper that already answers it, and name
 ## Opportunities
 ### 1. Short name (contradiction, gap, hidden assumption or theory worth testing)
 - **Now:** what current work says or takes for granted, with quote and page
+- **Closest test:** which part is settled, by which evidence, and which part is unverified
 - **Open:** what is unresolved or doubtful, and why
 - **Why it matters:** who would think or act differently if this were settled
 - **Unsure:** what could make this opportunity disappear
-- **Next check:** the paper, search, data access or person to consult first
+- **Next check:** the paper, search or evidence to consult first. For empirical AI give the simplest comparison that could separate the explanations and what a tie would mean.
 (for a hidden assumption, add its full record)
 
 ## Considered and dropped

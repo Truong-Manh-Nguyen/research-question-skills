@@ -1,11 +1,11 @@
 {
   "name": "research-question-skills",
-  "version": "1.2.0",
-  "description": "Four skills for developing research questions: find opportunities in papers, build a question from one of them, stress-test the contribution, and check citations against their sources.",
+  "version": "1.3.0",
+  "description": "Find research opportunities, develop questions, test contributions and verify evidence in social science and empirical AI.",
   "author": {
     "name": "Truong-Manh-Nguyen",
     "url": "https://github.com/Truong-Manh-Nguyen"
   },
   "repository": "https://github.com/Truong-Manh-Nguyen/research-question-skills",
-  "keywords": ["research", "research-question", "problematization", "theory", "phd", "academic", "citations", "notebooklm"]
+  "keywords": ["research", "research-question", "problematization", "theory", "phd", "academic", "citations", "notebooklm", "empirical-ml", "nlp", "measurement"]
 }

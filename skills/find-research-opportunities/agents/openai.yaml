@@ -1,4 +1,4 @@
 interface:
   display_name: "Find research opportunities"
-  short_description: "Find gaps and hidden assumptions, with quotes"
-  default_prompt: "Use $find-research-opportunities to find what is worth studying next in the papers I attach."
+  short_description: "Find defensible gaps and test what papers assume"
+  default_prompt: "Use $find-research-opportunities to identify the closest evidence and what remains worth testing in these papers."

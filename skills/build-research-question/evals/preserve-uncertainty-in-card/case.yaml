@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: preserve-uncertainty-in-card
+expected_outcome: |
+  Return the card with the original wording, distinguish exploration from confirmation, and preserve unknowns.

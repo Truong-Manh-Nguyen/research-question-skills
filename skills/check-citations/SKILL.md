@@ -1,6 +1,6 @@
 ---
 name: check-citations
-description: Check whether each cited source really says what the user's sentence claims, and whether a paper was understood correctly. Finds the passages, contrary ones included, with NotebookLM (now called Gemini Notebook) when it is available, confirms them in the paper itself, and returns a table with passage, page, verdict and smallest fix. Use this whenever someone wants to check, verify or audit citations, asks if a paper was misread or misquoted, mentions NotebookLM or Gemini Notebook, is about to build an argument on a key paper, has reworded or shortened sentences that cite something, or is about to submit a proposal, SOP, paper or thesis. Also for Vietnamese requests such as "kiểm tra trích dẫn", "check trích dẫn", "đối chiếu với bài gốc", "bài này có nói vậy không", "kiểm bằng NotebookLM". Not for formatting a reference list in APA or another style, or for judging how original a contribution is.
+description: Check whether each cited source really says what the user's sentence claims, and whether a paper was understood correctly. Finds the passages, contrary ones included, with NotebookLM (now called Gemini Notebook) when it is available, confirms them in the paper itself, and returns a table with passage, page, verdict and smallest fix. Use this whenever someone wants to check, verify or audit citations, asks if a paper was misread or misquoted, mentions NotebookLM or Gemini Notebook, is about to build an argument on a key paper, has reworded or shortened sentences that cite something, or is about to submit a proposal, SOP, paper or thesis. Also for Vietnamese requests such as "kiểm tra trích dẫn", "check trích dẫn", "đối chiếu với bài gốc", "bài này có nói vậy không", "kiểm bằng NotebookLM". Includes AI benchmark numbers, baselines, splits and table footnotes. Not for formatting a reference list in APA or another style, or for judging how original a contribution is.
 ---
 
 # Check citations against their sources
@@ -37,13 +37,15 @@ Sort each claim, because the kind decides what could settle it:
 | The user's own number | "In my pilot, 22% of..." | The script and the data: which version, what was counted and **out of what**, and a new run. Not a citation, but readers trust it like one |
 | Fact without a source | "Dropout exceeds 90%." | A source the user has to supply |
 
+For claims about a benchmark, ML experiment, model release, public dataset or computational proxy, read `references/empirical-ai.md`. Keep a paper's observation separate from the user's inference about the assumptions behind it. Split “already solved” into the specific tests the sentence says were performed.
+
 ## Step 2. Find the passage
 
 Work from **the sentence word for word, with the line before it**, and mark the part this source should support. A tidy paraphrase of the claim hides the very word that goes too far.
 
 **With NotebookLM.** Read `references/notebooklm.md` before you upload a file, write a question or read an answer. It has the question to use and what to ask the user first.
 
-**A second reader** helps for the closest study, for claims the argument stands on, and before submission. Give another AI the paper itself and the same question, without the first answer. Where the two differ, read the paper there. Where they agree, read it anyway. Details are in the same file.
+**A second reader** can help with pivotal claims. Only with permission to share the material, give another AI the paper and the same question, without the first answer. Where the two differ, read the paper there. Where they agree, read it anyway. Details are in the same file.
 
 **Without NotebookLM** (no access, no sign-in, or the user prefers not to upload), read the paper directly and say in the report that NotebookLM was not used. The check is just as valid, because Step 3 is what counts.
 
@@ -58,6 +60,8 @@ Work from **the sentence word for word, with the line before it**, and mark the 
 5. Note the page and a short search phrase copied from it. Say whether the page is the printed one or the page of the file, and whether the file is a preprint. Never guess a page number.
 
 A quote that NotebookLM gave and you cannot find in the paper is not evidence. Say so.
+
+**Snippet only:** record “[Abstract/Snippet only]” as access and “Not checked” as the verdict. Never reconstruct a quote, metric or page.
 
 **Abstract only:** never give "Supported" on an abstract. Abstracts often leave out limits and results that did not work out. If it matches the claim, the verdict is "Abstract only".
 
@@ -120,7 +124,7 @@ An AI saying that a reference is fake needs checking as much as one saying that 
 (what is missing for each. For a missing paper: the file, and the question to paste if the user uses NotebookLM. For "no study has...": where to search and with which terms)
 ```
 
-Under "Found with", write NotebookLM, a second AI (which one), direct reading, or abstract only. Leave "Fix first" out if there is nothing to fix. Give problems with a reference (Step 6) a row in "Fix first".
+When source passages conflict, show both, flag what cannot be verified and avoid guessing which matches the actual run. For numerical claims include the table, row, column and relevant qualification in the passage or locator cell. Mark partial access and identify the sections inspected. Under "Found with", write NotebookLM, a second AI (which one), direct reading, or abstract only. Leave "Fix first" out if there is nothing to fix. Give problems with a reference (Step 6) a row in "Fix first".
 
 If an AI proposed new wording, add a short table: what it proposed, taken or refused, why. If this is a repeat check, say which sentences changed since the last one and that the others were not read again.
 

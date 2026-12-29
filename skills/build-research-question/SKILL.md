@@ -1,6 +1,6 @@
 ---
 name: build-research-question
-description: Turn one research opportunity (a gap, a contradiction, a doubted assumption or a theory to test) into a research question the researcher wrote and can defend, together with the reason behind it and what each possible result would teach. Asks questions first and offers wording only when the user asks for it. Use this whenever someone wants to form, sharpen, narrow or rewrite a research question, shares a draft question and asks if it works, or wants to turn a gap or an idea into a question, even if they only say "help me with my RQ". Also for Vietnamese requests such as "xây dựng câu hỏi nghiên cứu", "viết RQ", "câu hỏi này được chưa", "thu hẹp câu hỏi", "từ khoảng trống này hỏi gì". Stops at a one-page question card, before methods and proposal writing. Not for a verdict on how original or strong a contribution is.
+description: Turn one research opportunity (a gap, a contradiction, a doubted assumption or a theory to test) into a research question the researcher wrote and can defend, together with the reason behind it and what each possible result would teach. Asks questions first and offers wording only when the user asks for it. Use this whenever someone wants to form, sharpen, narrow or rewrite a research question, shares a draft question and asks if it works, or wants to turn a gap or an idea into a question, even if they only say "help me with my RQ". Also for Vietnamese requests such as "xây dựng câu hỏi nghiên cứu", "viết RQ", "câu hỏi này được chưa", "thu hẹp câu hỏi", "từ khoảng trống này hỏi gì". Includes empirical AI and NLP questions about targets, competing explanations and fair comparisons. Stops at a one-page question card, before methods and proposal writing. Not for a verdict on how original or strong a contribution is.
 ---
 
 # Build a research question
@@ -12,6 +12,8 @@ Help the researcher write a question they can defend, and leave with a one-page 
 Write in the user's language, headings included. Leave the question itself in the language the user wrote it in.
 
 ## Step 1. Take in the opportunity
+
+For empirical ML, NLP or a computational measure, read `references/empirical-ai.md` before handling a draft, offering wording or starting the interview. Carry over the nearest result, its limits and any restrictions the user gave. Use the same interview and one-page limit.
 
 Start from one opportunity: from the `find-research-opportunities` skill, or in the user's own words. Repeat it back in one or two sentences so that a misunderstanding shows early.
 
@@ -32,6 +34,7 @@ The kind decides what the rest has to contain.
 | Challenge an assumption | What to assume instead, and what stays the same |
 | Test a theory | The reason the theory gives, and a result that would count against it |
 | Fill a gap | What stays stuck without it, and a reason to expect something in particular |
+| Check a measurement or prediction claim | The target, the observation used for it, a credible alternative and where they would give different answers |
 | Explore something poorly understood | What to look at, and what observation would change the first explanation |
 
 Building theory and testing theory are both real contributions, and one study can do some of each (Colquitt & Zapata-Phelan 2007: 1282, 1298). Do not push the user towards the bolder kind.
@@ -53,6 +56,8 @@ Fit questions 2 to 5 to the kind from Step 2. Someone testing a theory may doubt
 7. Which answer are you hoping for?
 
 Question 3 is the heart: "What and How describe; only Why explains" (Whetten 1989: 491). If the user answers with a list of variables or a list of citations, ask again what makes one thing lead to the other. It is fine to answer "I don't know yet". Write that on the card.
+
+For a benchmark or measurement question, the reason can be a property of the evidence, such as a score that ignores minority votes. Ask which observation would separate the rival interpretations. A question about predictive value does not require a causal story about people. Distinguish the recorded outcome from an intended use that would require additional evidence.
 
 Question 7 is there because a hoped-for answer quietly shapes the question. Naming it is enough.
 
@@ -108,6 +113,8 @@ If you still lack an answer that changes the options, such as who the readers ar
 - **Not settled yet:**
 - **Wording:** the user's own, or adapted from an AI suggestion
 ```
+
+For empirical AI, put the target, unit and time under “What we would see”, and the fairest comparison under “Another explanation”. Use “This keeps” for what the closest study established. Record the status of any pilot. Include an inconclusive outcome in the table when uncertainty matters.
 
 Write only what the user has told you, in their words where you can. Where they have said nothing, write "to do". That is a useful reminder. A line you made up is a trap, because the user will have to defend it as their own. In the table, list each way the results could turn out, and fill in "We would then think" only where the user has said what they would conclude.
 

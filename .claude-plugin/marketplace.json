@@ -3,7 +3,7 @@
   "owner": {
     "name": "Truong-Manh-Nguyen"
   },
-  "description": "Skills for finding, building and testing research questions.",
+  "description": "Research questions and evidence checks for social science and empirical AI.",
   "plugins": [
     {
       "name": "research-question-skills",

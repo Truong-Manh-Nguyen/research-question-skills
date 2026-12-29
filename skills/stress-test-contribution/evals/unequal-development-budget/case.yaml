@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: unequal-development-budget
+expected_outcome: |
+  Identify the unequal development budget as the decisive issue and give a matched comparison.

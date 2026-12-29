@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: overlap-with-disclosed-limit
+expected_outcome: |
+  The answer credits the prior allocation work and treats the validation budget as a disclosed limitation. It proposes a conditional opportunity, with evidence that could rule it out.

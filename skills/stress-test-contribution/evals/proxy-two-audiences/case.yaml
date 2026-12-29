@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: proxy-two-audiences
+expected_outcome: |
+  Preserve the controlled template comparison while challenging the unsupported strategic inference. Give separate judgements.

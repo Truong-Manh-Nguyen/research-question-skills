@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: stable-ranking-wrong-target
+expected_outcome: |
+  Keep the limited evidence for task completion and identify the unsupported move to decision quality.

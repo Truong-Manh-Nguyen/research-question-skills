@@ -9,7 +9,24 @@ Bốn skill giúp bạn đi từ vài bài báo đã đọc tới một câu h�
 | **3. Thử thách đóng góp**<br>`stress-test-contribution` | Câu hỏi, abstract hoặc proposal | Điểm yếu nhất, trích đúng câu của bạn, kèm cách sửa nhỏ nhất. Không chấm điểm |
 | **Kiểm trích dẫn**<br>`check-citations` | Bài viết có trích dẫn và các bài báo gốc | Bảng từng câu: đoạn gốc, số trang, kết luận và cách sửa nhỏ nhất. NotebookLM (nay là Gemini Notebook) giúp tìm đoạn, bài gốc quyết định đúng sai |
 
-Dùng lần lượt 1, 2, 3 hoặc dùng riêng từng skill. Kiểm trích dẫn vào hai lúc: khi một bài trở thành chỗ dựa cho lập luận, và khi câu chữ đã ổn định trước khi nộp. Bộ này dừng trước phần chọn phương pháp và viết proposal.
+Dùng lần lượt 1, 2, 3 hoặc dùng riêng từng skill. Kiểm trích dẫn vào hai lúc: khi một bài trở thành chỗ dựa cho lập luận, và khi câu chữ đã ổn định trước khi nộp. Bộ này giúp chọn phép so sánh tối thiểu để biết câu hỏi có trả lời được hay không. Thiết kế nghiên cứu chi tiết và viết proposal là các bước sau.
+
+## Phiên bản 1.3.0 · Management và empirical AI
+
+[Đọc hướng dẫn tiếng Việt với sáu ví dụ từ toàn văn](docs/problematization-ai.md) · Từ một điểm benchmark đến câu hỏi nghiên cứu, có dẫn vị trí bảng và phụ lục.
+
+**Một bài rất gần có thể bác bỏ lời tuyên bố “lần đầu tiên” mà vẫn để ngỏ một câu hỏi quan trọng.** Khi gặp bài đó, hãy chỉ ra kết quả nào bạn chấp nhận, suy luận nào còn cần một giả định và quan sát nào có thể phân biệt hai cách giải thích. Nếu tác giả đã công khai giới hạn, hãy ghi nhận điều đó. Chỉ gọi một giả định là ngầm khi có căn cứ trong văn bản.
+
+Ví dụ, [Kohli (2026), tr. 97](https://aclanthology.org/2026.pandora-1.4.pdf#page=10) nêu rõ rằng khi giảm số phiếu dùng để huấn luyện, tác giả vẫn dùng toàn bộ 100 phiếu mỗi mục ở tập validation để chọn thời điểm dừng. Nếu ngân sách phải chi cho cả hai tập, cách phân bổ tối ưu có thể thay đổi. Đây là một suy luận cần kiểm tra. Muốn đánh giá tính mới, còn phải đọc các nghiên cứu về phân bổ nhãn và lựa chọn mô hình.
+
+| Khi cần | Hướng dẫn mới trong từng gói |
+|---|---|
+| Tìm cơ hội | [Đối chiếu bài gần nhất và bảy câu hỏi về bằng chứng](skills/find-research-opportunities/references/empirical-ai.md) |
+| Xây câu hỏi | [Chốt đại lượng cần đo và điều học được từ từng kết quả](skills/build-research-question/references/empirical-ai.md) |
+| Phản biện | [Chọn baseline công bằng, kiểm tra rò rỉ thông tin và ngân sách](skills/stress-test-contribution/references/empirical-ai.md) |
+| Kiểm trích dẫn | [Đọc lại từng ô trong bảng, đơn vị và chú thích](skills/check-citations/references/empirical-ai.md) |
+
+Các hướng dẫn này dùng khi lập luận phụ thuộc vào mô hình, benchmark hoặc cách đo bằng dữ liệu. Với câu hỏi thuần lý thuyết, bạn vẫn dùng quy trình cũ. Từng gói hoạt động độc lập. Nếu đã cài từ ZIP, hãy cập nhật các bản đã tải lên bằng tệp mới trong [dist](dist). Việc đẩy code lên GitHub chỉ cập nhật repo.
 
 ## Cài đặt
 
@@ -22,7 +39,7 @@ Tải các tệp ZIP trong thư mục [`dist`](dist) về máy (bấm vào từn
 **Claude Code:** chọn một trong hai cách, dùng cả hai thì mỗi skill hiện hai lần.
 
 - Đăng nhập cùng tài khoản claude.ai: skill đã tải lên ở trên tự có, không cần làm gì thêm (cần Claude Code 2.1.273 trở lên).
-- Không dùng claude.ai: chạy hai lệnh dưới đây. Repo để riêng tư nên máy phải đăng nhập sẵn GitHub.
+- Bạn cũng có thể cài trực tiếp từ GitHub bằng hai lệnh dưới đây.
 
 ```
 claude plugin marketplace add Truong-Manh-Nguyen/research-question-skills
@@ -38,6 +55,12 @@ claude plugin install research-question-skills@research-question-skills
 - "Phản biện abstract này, đóng góp đã đủ mạnh chưa?"
 - "Kiểm trích dẫn đoạn này bằng NotebookLM giúp mình."
 
+Ví dụ cho dự án AI dùng dữ liệu lưu trữ
+
+- “Bài gần nhất cũng dùng ChaosNLI. Tách kết quả đã biết, giới hạn tác giả tự nêu và giả định mình đang suy ra. Chỉ dùng dữ liệu công khai, không tuyển người.”
+- “Phản biện nhận định rằng thay đổi câu chữ cho thấy startup đổi thị trường. Đánh giá riêng đóng góp cho CS và Strategy. Nêu phép kiểm tra nhỏ nhất có thể khiến bạn đổi kết luận.”
+- “Kiểm lại tuyên bố tiết kiệm 50% nhãn. Đối chiếu bảng chính với phụ lục và tính cả chi phí chọn checkpoint.”
+
 Nếu skill không tự chạy, gọi thẳng tên nó:
 
 - ChatGPT: gõ `@` rồi chọn skill.
@@ -49,7 +72,7 @@ Nếu skill không tự chạy, gọi thẳng tên nó:
 - Skill 2 hỏi bạn trước và chỉ gợi ý câu chữ khi bạn yêu cầu. Bạn là người phải bảo vệ câu hỏi, nên câu hỏi nên là của bạn.
 - Skill không biết hết tài liệu trong ngành. Câu "chưa có ai nghiên cứu" luôn cần một lần tìm kiếm có ghi lại.
 - `check-citations` cần toàn văn bài báo. Chỉ có abstract thì câu đó được ghi là chưa kiểm đủ. Tải bài lên NotebookLM là gửi tệp cho Google, nên đừng tải bài bạn không được phép chia sẻ.
-- Tám bài gốc của ba skill đầu đều thuộc khoa học xã hội, phần lớn về quản trị. Ngành khác có thể có chuẩn khác.
+- Khung problematization ban đầu dựa vào khoa học xã hội, phần lớn về quản trị. Các ví dụ AI giúp chuyển cách đặt vấn đề sang kiểm tra phép đo và so sánh thực nghiệm. Chúng không chứng minh một research gap đang tồn tại.
 - Skill nói được độc giả nào có thể thấy ý tưởng hiển nhiên hay vô lý, và vì sao. Nó không thay được việc hỏi người thật.
 
 ## Sửa skill
@@ -59,7 +82,7 @@ Nếu skill không tự chạy, gọi thẳng tên nó:
 3. Tải ZIP mới lên ChatGPT hoặc claude.ai. Claude Code đồng bộ từ claude.ai thì tự nhận bản mới khi mở phiên sau.
 4. Nếu Claude Code cài bằng hai lệnh ở trên: tăng `version` trong `.claude-plugin/plugin.json`, đẩy lên GitHub, rồi chạy `claude plugin marketplace update research-question-skills` và `claude plugin update research-question-skills@research-question-skills`.
 
-Mỗi skill có vài ca kiểm thử trong thư mục `evals/`. Tài liệu trong đó là hư cấu và có cài lỗi sẵn.
+Chạy `python scripts/verify.py` để đối chiếu gói ZIP với mã nguồn và kiểm tra cấu trúc các ca thử. Lệnh này không gọi mô hình. Để đánh giá hành vi, dùng `prompt.md` của từng ca trong `evals/`, đặt tệp đầu vào theo `case.yaml` nếu có, rồi đối chiếu câu trả lời với từng tiêu chí trong `graders/`. Dữ liệu trong các ca thử là hư cấu.
 
 ## Nguồn
 
@@ -74,6 +97,15 @@ Repo chỉ chứa câu trích ngắn có ghi nguồn, không chứa toàn văn b
 - Tihanyi, L. (2020). From "that's interesting" to "that's important". *Academy of Management Journal, 63*(2), 329-331.
 - Whetten, D. A. (1989). What constitutes a theoretical contribution? *Academy of Management Review, 14*(4), 490-495.
 
+### Đọc thêm về empirical AI
+
+- [Truong et al. (2026). A Tutorial on Measurement Science for Language Model Evaluation](https://aclanthology.org/2026.aacl-tutorials.3.pdf) · Phân tích phạm vi của kết luận và động lực tối ưu điểm.
+- [Afli & Frank (2026). The Benchmark Is Not the Construct: Toward Distribution-Based Evaluation in NLP](https://aclanthology.org/2026.findings-emnlp.1992.pdf) · Kiểm tra kết quả khi điều kiện đánh giá thay đổi.
+- [Herrmann et al. (2024). Position: Why We Must Rethink Empirical Research in Machine Learning](https://proceedings.mlr.press/v235/herrmann24b.html) · Phân biệt khám phá từ dữ liệu và kiểm chứng một dự đoán.
+- [Baan et al. (2022). Stop Measuring Calibration When Humans Disagree](https://aclanthology.org/2022.emnlp-main.124/) · Xác định mục tiêu khi người gán nhãn bất đồng.
+- [Zhang, Gong & Choi (2021). Learning with Different Amounts of Annotation: From Zero to Many Labels](https://aclanthology.org/2021.emnlp-main.601/) · Đánh đổi giữa số mẫu và số nhãn trên mỗi mẫu.
+- [Kohli (2026). Metric-Dependent Annotation Saturation for Learning from Label Distributions](https://aclanthology.org/2026.pandora-1.4.pdf) · Kiểm tra giới hạn của kết luận về số nhãn cần thiết.
+
 ---
 
 ## English
@@ -84,5 +116,11 @@ Four skills that take you from a few papers to a research question you can defen
 2. **build-research-question** interviews you and helps you write one question, the reason behind it, and what each result would teach. It suggests wording only when you ask.
 3. **stress-test-contribution** finds the weakest point of a question, abstract or proposal and the smallest fix. It gives no scores.
 4. **check-citations** checks whether each source really says what your sentence claims, at any stage. NotebookLM helps to find the passage, and the paper itself settles the verdict.
+
+**Version 1.3.0** extends the social science workflow to empirical AI, NLP and data mining. Compare the nearest paper at the level of its claim, evidence and assumptions. Retire a first-study claim when the test already exists. Keep a narrower question only when it would resolve a real uncertainty. Each ZIP includes its own guide. Upload the new ZIPs to update manually installed copies.
+
+See the [six worked readings in Vietnamese](docs/problematization-ai.md) for the reasoning and source locations.
+
+Try “Compare these studies on the same benchmark. What did each actually test, which limitations did the authors disclose, and what observation could distinguish the remaining explanations?”
 
 **Install.** Download the ZIP files from [`dist`](dist) and upload them one by one. In ChatGPT (Business, Enterprise, Healthcare or Edu), go to Plugins, Skills, Add, Upload from your computer. In claude.ai, go to [Plugins](https://claude.ai/plugins), Add, Upload plugin, with code execution switched on. Claude Code picks them up from the same claude.ai account. Without one, run the two commands above.

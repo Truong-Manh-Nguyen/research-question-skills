@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: table-and-validation-footnote
+expected_outcome: |
+  Separate the error claim and the validation clause. Correct relative versus absolute units and cite the table note.
