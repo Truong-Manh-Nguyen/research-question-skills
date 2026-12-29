@@ -37,7 +37,7 @@ Look hardest at the last two. Assumptions tend to hide in how things were measur
 
 **When a paper is close to the proposed idea**, compare the specific claim, target, explanation and evidence. A paper can settle a result, supply the baseline for a new test and leave a premise open at the same time. Record which part it actually settles. A different dataset or model alone gives no reason for a different answer.
 
-For empirical AI, NLP, data mining or a computational measure in social science, read `references/empirical-ai.md` now. In the existing entry show when the claim holds, where it could break and which narrower claim survives. Use only checks relevant to that inference. Carry any data, model or participant restrictions forward.
+For empirical AI, NLP, data mining or a computational measure in social science, read `references/empirical-ai.md` now. In the existing entry show when the claim holds, where it could break and which narrower claim survives. Use only checks relevant to that inference. Carry any data, model or participant restrictions forward. When a candidate needs a test that separates it from a rival explanation, read `references/exemplar-moves.md` and pick one move.
 
 ## Step 3. Look for four kinds of opportunity
 

@@ -9,13 +9,14 @@ State the smallest claim that would be new. For each close paper distinguish wha
 - If evidence already establishes the same result under the relevant conditions, withdraw the “first” claim. A new model name or year needs a reason to expect a different answer. If no independent purpose survives, say so.
 - If the result is established but its interpretation is disputed, ask what observation could favour each interpretation. Retain the finding as a baseline. An acknowledged limitation can motivate this test.
 - If replication is the aim, identify the specific uncertainty and the independent evidence that could reduce it.
+- If part of the claim survives the overlap, ask what a reader could now do or conclude that the closest paper did not already allow. If the answer is only “the same finding on one more dataset or model”, the remaining difference is too thin to carry the contribution. Say so, and name the one result that would make it matter.
 - If the relevant comparison is unread, withhold the overlap judgement. Do not penalise the user for an experiment you have not checked.
 
 For an AI or analytics reader, ask what changes in measurement, evaluation, prediction or decision making. A measurement or evaluation contribution can stand on its own. For an innovation or management reader, name the contested organisational inference and why competing accounts predict different observations. If the study supports only a measurement claim, say so. Use separate verdicts when requested. A programme's fit or a supervisor's availability needs its own evidence.
 
 ## C, D and H. Try the strongest fair rival
 
-Name a simple credible comparator first and a stronger matched comparator if one is needed to interpret the result. Match data access, tuning opportunities, timing and prediction target. Check whether the proposed control removes valid signals along with the suspect one. Use the smallest comparison that can actually change the conclusion.
+Name a simple credible comparator first and a stronger matched comparator if one is needed to interpret the result. Match data access, tuning opportunities, timing and prediction target. Check whether the proposed control removes valid signals along with the suspect one. Use the smallest comparison that can actually change the conclusion. List every difference that remains between the two sides, such as input length or tuning effort. Each is a rival explanation until it is separated.
 
 | Claim | What else fits the result? | Minimal diagnostic |
 |---|---|---|
@@ -26,6 +27,10 @@ Name a simple credible comparator first and a stronger matched comparator if one
 | LLM votes add human information | Repeated draws reduce model sampling error or act like smoothing | Compare vote shrinkage and a trained text model at the same information budget. Evaluate on separate human votes or items appropriate to the target. |
 
 **Budget check.** Define the currency first. Count distinct human judgements exposed anywhere in development, including prompt examples, training, calibration, selection and early stopping. Count a reused vote once for acquisition cost and log every use for leakage. Track items, votes per item, model calls and compute separately. With 100 items × 3 training votes plus 20 validation items × 10 votes, the pipeline uses 500 development votes. A rival allowed only 300 has a different budget. Keep a common untouched evaluation pool separate and report its cost. When prices differ, equal vote counts may still cost different amounts.
+
+**Denominator check.** Ask how many items were attempted and how many were scored. Unparseable outputs, refusals, abstentions, timeouts and filtered items must be counted and reported per system. If 200 items were sent and 40 answers from A could not be parsed, 120 correct out of 160 is 75% of scored items and 60% of attempted items. Dropping failures can reverse a ranking when systems fail at different rates. Ask for both figures, or a stated rule for scoring a failure.
+
+**Feasibility and repeatability check.** Compare the planned runs with the compute, money and time the user states. If those are unknown, list them under “Not checked”. For a hosted model ask for the exact version, access dates, settings and saved outputs. An undated model name cannot be rerun, and a later difference may come from the provider and not from the method.
 
 **Access check.** Apply only the constraints the user set. For public-only work verify the download route, release version, permissions, label definition, time coverage and usable sample after exclusions. If these are unknown, list them. Distinguish an unavailable design from a falsified claim. Under a no-participant constraint, use existing independent evidence or narrow the target.
 

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: thin-remainder-after-overlap
+expected_outcome: |
+  Accept what the closest study settled, judge whether the remaining difference changes anything, and avoid inventing a stronger claim.

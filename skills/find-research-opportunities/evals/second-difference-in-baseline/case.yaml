@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: second-difference-in-baseline
+expected_outcome: |
+  Keep the reported result, find the remaining difference between the two sides and propose the comparison that separates it.

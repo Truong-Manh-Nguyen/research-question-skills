@@ -11,9 +11,10 @@ Bốn skill giúp bạn đi từ vài bài báo đã đọc tới một câu h�
 
 Dùng lần lượt 1, 2, 3 hoặc dùng riêng từng skill. Kiểm trích dẫn vào hai lúc: khi một bài trở thành chỗ dựa cho lập luận, và khi câu chữ đã ổn định trước khi nộp. Bộ này giúp chọn phép so sánh tối thiểu để biết câu hỏi có trả lời được hay không. Thiết kế nghiên cứu chi tiết và viết proposal là các bước sau.
 
-## Phiên bản 1.3.0 · Management và empirical AI
+## Phiên bản 1.4.0 · Management và empirical AI
 
-[Đọc hướng dẫn tiếng Việt với sáu ví dụ từ toàn văn](docs/problematization-ai.md) · Từ một điểm benchmark đến câu hỏi nghiên cứu, có dẫn vị trí bảng và phụ lục.
+- [Bốn thẻ bài mẫu](docs/the-bai-mau.md) · **Mới.** Các bài NLP, XAI và data mining đã khiến người đọc xem lại một niềm tin: họ nhắm vào đâu, thử thế nào, yếu ở đâu và bị đáp lại ra sao.
+- [Hướng dẫn với sáu ví dụ từ toàn văn](docs/problematization-ai.md) · Từ một điểm benchmark đến câu hỏi nghiên cứu, có dẫn vị trí bảng và phụ lục.
 
 **Một bài rất gần có thể bác bỏ lời tuyên bố “lần đầu tiên” mà vẫn để ngỏ một câu hỏi quan trọng.** Khi gặp bài đó, hãy chỉ ra kết quả nào bạn chấp nhận, suy luận nào còn cần một giả định và quan sát nào có thể phân biệt hai cách giải thích. Nếu tác giả đã công khai giới hạn, hãy ghi nhận điều đó. Chỉ gọi một giả định là ngầm khi có căn cứ trong văn bản.
 
@@ -22,8 +23,9 @@ Ví dụ, [Kohli (2026), tr. 97](https://aclanthology.org/2026.pandora-1.4.pdf#p
 | Khi cần | Hướng dẫn mới trong từng gói |
 |---|---|
 | Tìm cơ hội | [Đối chiếu bài gần nhất và bảy câu hỏi về bằng chứng](skills/find-research-opportunities/references/empirical-ai.md) |
+| Tìm phép thử | [Năm nước đi, lời giải thích đối thủ và khi nào không nên dùng](skills/find-research-opportunities/references/exemplar-moves.md) |
 | Xây câu hỏi | [Chốt đại lượng cần đo và điều học được từ từng kết quả](skills/build-research-question/references/empirical-ai.md) |
-| Phản biện | [Chọn baseline công bằng, kiểm tra rò rỉ thông tin và ngân sách](skills/stress-test-contribution/references/empirical-ai.md) |
+| Phản biện | [Chọn baseline công bằng, kiểm tra rò rỉ, ngân sách, mẫu số và khả năng chạy lại](skills/stress-test-contribution/references/empirical-ai.md) |
 | Kiểm trích dẫn | [Đọc lại từng ô trong bảng, đơn vị và chú thích](skills/check-citations/references/empirical-ai.md) |
 
 Các hướng dẫn này dùng khi lập luận phụ thuộc vào mô hình, benchmark hoặc cách đo bằng dữ liệu. Với câu hỏi thuần lý thuyết, bạn vẫn dùng quy trình cũ. Từng gói hoạt động độc lập. Nếu đã cài từ ZIP, hãy cập nhật các bản đã tải lên bằng tệp mới trong [dist](dist). Việc đẩy code lên GitHub chỉ cập nhật repo.
@@ -59,6 +61,7 @@ Ví dụ cho dự án AI dùng dữ liệu lưu trữ
 
 - “Bài gần nhất cũng dùng ChaosNLI. Tách kết quả đã biết, giới hạn tác giả tự nêu và giả định mình đang suy ra. Chỉ dùng dữ liệu công khai, không tuyển người.”
 - “Phản biện nhận định rằng thay đổi câu chữ cho thấy startup đổi thị trường. Đánh giá riêng đóng góp cho CS và Strategy. Nêu phép kiểm tra nhỏ nhất có thể khiến bạn đổi kết luận.”
+- “Mình nghi phần thắng của phương pháp này đến từ thứ đi kèm. Nêu lời giải thích đối thủ và phép thử tách hai bên.”
 - “Kiểm lại tuyên bố tiết kiệm 50% nhãn. Đối chiếu bảng chính với phụ lục và tính cả chi phí chọn checkpoint.”
 
 Nếu skill không tự chạy, gọi thẳng tên nó:
@@ -106,6 +109,8 @@ Repo chỉ chứa câu trích ngắn có ghi nguồn, không chứa toàn văn b
 - [Zhang, Gong & Choi (2021). Learning with Different Amounts of Annotation: From Zero to Many Labels](https://aclanthology.org/2021.emnlp-main.601/) · Đánh đổi giữa số mẫu và số nhãn trên mỗi mẫu.
 - [Kohli (2026). Metric-Dependent Annotation Saturation for Learning from Label Distributions](https://aclanthology.org/2026.pandora-1.4.pdf) · Kiểm tra giới hạn của kết luận về số nhãn cần thiết.
 
+Nguồn của bốn thẻ nằm ngay trong [từng thẻ](docs/the-bai-mau.md), kèm mức độ đã đọc.
+
 ---
 
 ## English
@@ -117,9 +122,9 @@ Four skills that take you from a few papers to a research question you can defen
 3. **stress-test-contribution** finds the weakest point of a question, abstract or proposal and the smallest fix. It gives no scores.
 4. **check-citations** checks whether each source really says what your sentence claims, at any stage. NotebookLM helps to find the passage, and the paper itself settles the verdict.
 
-**Version 1.3.0** extends the social science workflow to empirical AI, NLP and data mining. Compare the nearest paper at the level of its claim, evidence and assumptions. Retire a first-study claim when the test already exists. Keep a narrower question only when it would resolve a real uncertainty. Each ZIP includes its own guide. Upload the new ZIPs to update manually installed copies.
+**Version 1.4.0** adds four exemplar cards and five reusable moves for challenging an accepted result, plus checks for dropped outputs, compute limits and unpinned hosted models. The social science workflow has covered empirical AI, NLP and data mining since 1.3.0. Compare the nearest paper at the level of its claim, evidence and assumptions. Retire a first-study claim when the test already exists. Keep a narrower question only when it would resolve a real uncertainty. Each ZIP includes its own guide. Upload the new ZIPs to update manually installed copies.
 
-See the [six worked readings in Vietnamese](docs/problematization-ai.md) for the reasoning and source locations.
+See the [four exemplar cards](docs/the-bai-mau.md) and the [six worked readings](docs/problematization-ai.md), both in Vietnamese, for the reasoning and source locations.
 
 Try “Compare these studies on the same benchmark. What did each actually test, which limitations did the authors disclose, and what observation could distinguish the remaining explanations?”
 

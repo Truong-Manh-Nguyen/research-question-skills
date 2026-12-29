@@ -35,6 +35,8 @@ This commits to predicting votes under that process. It leaves the views of a br
 | Difference tightly bounded inside a justified tolerance | Either procedure may serve this target at the chosen precision. Cost may decide. |
 | Interval includes a meaningful gain and harm | The evidence cannot yet guide the choice. |
 
+Ask whether the comparison can be run with the compute, budget and time the user has. If it cannot, look for a smaller comparison that answers the same question before narrowing the claim. When a hosted model is part of the evidence, the question is about a named version on given dates. Put both on the card, and put “may not be repeatable if the provider retires or changes it” under “Not settled yet”.
+
 For a no-participant project, check whether independent votes or other validation evidence already exist. If the required target is unavailable, state that limit. Keep the question open to a null finding and avoid treating the direction seen in a pilot as a premise.
 
 ## Two source-based interview moves

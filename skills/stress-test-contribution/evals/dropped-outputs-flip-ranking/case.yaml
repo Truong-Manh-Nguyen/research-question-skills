@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: dropped-outputs-flip-ranking
+expected_outcome: |
+  Recompute accuracy over all attempted items, show that the ranking reverses, and ask for a stated rule for failed outputs.

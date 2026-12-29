@@ -4,6 +4,8 @@ Một nhóm báo cáo mô hình đạt 95% số lượt hoàn thành tác vụ. 
 
 Hướng dẫn này vận dụng *problematization* vào nghiên cứu AI thực nghiệm. Sáu bài dưới đây cung cấp ví dụ về cách đánh giá một suy luận. Việc đặt chúng vào cùng một quy trình là cách tổng hợp của repo. Không mặc định các tác giả dùng phương pháp của Alvesson và Sandberg hay cùng chia sẻ một giả định.
 
+Sáu bài này dạy cách kiểm tra một suy luận, không phải sáu mẫu mực về problematization. Kohli chẳng hạn đã tự công khai giới hạn được dùng ở đây, nên không có giả định ngầm nào để lật. Muốn học cách *tạo ra* một thách thức, đọc [bốn thẻ bài mẫu](the-bai-mau.md).
+
 ## Đọc một bài gần đề tài như thế nào?
 
 1. **Ghi nhận điều đã biết.** Chép câu kết luận ngắn kèm vị trí. Tìm thí nghiệm mạnh nhất, cả trong phụ lục. Bài đó quan sát ai hoặc cái gì, tại thời điểm nào, theo tiêu chí nào?
@@ -27,7 +29,7 @@ Tác giả phân biệt sai số do lấy mẫu với sai lệch do xác định
 
 [Haithem Afli & Manuel Frank (2026). The Benchmark Is Not the Construct: Toward Distribution-Based Evaluation in NLP](https://aclanthology.org/2026.findings-emnlp.1992.pdf) · Position paper có hai minh hoạ, tr. 42441–42465, nhất là §4–6 và Phụ lục B–C.
 
-Tác giả ghi nhận HTEB là tiền nhiệm thực nghiệm gần nhất theo đánh giá của họ. Đóng góp họ đề xuất là liên kết định nghĩa năng lực, cách tạo mẫu, biến đổi hợp lệ, đánh giá lặp và báo cáo theo phạm vi kết luận. Một bootstrap trên tập cố định không thể tự trả lời điều gì sẽ xảy ra nếu đổi cách đặt câu hỏi.
+Tác giả ghi nhận HTEB là tiền nhiệm thực nghiệm gần nhất theo đánh giá của họ. HTEB cũng do chính hai tác giả này viết (Frank & Afli, 2026a trong danh mục của bài), nên đây là so sánh với công trình trước của mình. Đóng góp họ đề xuất là liên kết định nghĩa năng lực, cách tạo mẫu, biến đổi hợp lệ, đánh giá lặp và báo cáo theo phạm vi kết luận. Một bootstrap trên tập cố định không thể tự trả lời điều gì sẽ xảy ra nếu đổi cách đặt câu hỏi.
 
 Với 14 mô hình, 3.000 câu hỏi từ 1.000 đoạn SQuAD và sáu lượt chạy, thứ hạng chung khá ổn định. Khoảng tin cậy 95% của cả năm so sánh cặp RoBERTa-base và XLM-R-large đều chứa 0. Thứ hạng điểm ước lượng có lúc đổi chỗ. Bằng chứng này chưa xác lập mô hình nào tốt hơn, cũng chưa chứng minh tương đương (Bảng 4–5).
 
@@ -47,7 +49,7 @@ Nếu mục tiêu là tái tạo phân phối phiếu quan sát, một oracle tr
 
 Bài dùng lại dữ liệu có sẵn để xét cách phân bổ nhãn huấn luyện. Bảng 11 đối chiếu 6.000 mẫu mỗi mẫu một nhãn với 1.000 mẫu một nhãn cộng 500 mẫu mỗi mẫu mười nhãn. §4.4 còn thử 1.000 mẫu một nhãn so với 500 mẫu hai nhãn. Câu hỏi chung về độ rộng và độ sâu đã có đối chứng trực tiếp.
 
-**Vận dụng.** Kiểm tra số liệu từng bảng. Ở [Bảng 10](https://aclanthology.org/2021.emnlp-main.601.pdf#page=13), phép tính của chúng tôi từ hai dòng in trên trang cho 130K + 0,5K × 20 = 140K và 145K + 5K × 5 = 170K. Chú thích ghi 150K mỗi dòng. Cần đối chiếu mã hoặc đính chính mới biết cấu hình thực chạy. Không dùng riêng điểm này để bác bỏ các bảng khác.
+**Vận dụng.** Kiểm tra số liệu từng bảng. Ở [Bảng 10](https://aclanthology.org/2021.emnlp-main.601.pdf#page=13), phép tính của chúng tôi từ hai dòng in trên trang cho 130K + 0,5K × 20 = 140K và 145K + 5K × 5 = 170K. Chú thích ghi 150K mỗi dòng. Một cách đọc có thể là số mẫu bị in nhầm: nếu cả ba dòng nhiều nhãn đều dùng 1K mẫu thì tổng đúng bằng 150K. Đây là phỏng đoán của chúng tôi. Cần đối chiếu mã hoặc đính chính mới biết cấu hình thực chạy. Không dùng riêng điểm này để bác bỏ các bảng khác.
 
 ### 5. Đổi câu hỏi khi tác giả đã nêu giới hạn
 
@@ -70,6 +72,9 @@ Tác giả phân biệt khám phá để hiểu hiện tượng với khám phá
 - Bài gần nhất đã trả lời chính xác phần nào? Có đối chứng hoặc phụ lục nào khiến mình phải bỏ tuyên bố mới?
 - Bằng chứng nào cho thấy có người thực sự dùng phép suy luận mình chất vấn?
 - Phép kiểm tra có lặp lại chính giả định đang bị nghi ngờ không?
+- Sau phép so sánh, hai bên còn khác nhau ở điểm nào nữa? Điểm đó có tạo ra cùng kết quả không?
+- Bao nhiêu mục đã được gửi, bao nhiêu mục được chấm? Câu trả lời hỏng, từ chối hoặc bỏ trống được tính thế nào?
+- Mình có đủ máy, tiền và thời gian để chạy không? Nếu dùng mô hình qua API, mình đã ghi phiên bản và ngày gọi chưa?
 - Với dữ liệu sẵn có, mình có thể phân biệt hai cách giải thích đến mức nào? Nếu chưa đủ, kết luận hẹp nhất còn đáng biết là gì?
 
 **Phạm vi.** Đối chiếu sáu toàn văn ngày 29/12/2026, gồm phụ lục nếu có. Các đoạn vận dụng là phân tích của repo. Chưa chạy lại mã của các bài, xác minh độc lập mọi tài liệu họ dẫn hoặc thực hiện systematic review. Tên bài và vị trí giúp người đọc kiểm tra lại lập luận.
